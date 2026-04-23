@@ -1,0 +1,7 @@
+{
+  "extends": "../../packages/tsconfig/react-extension.json",
+  "compilerOptions": {
+    "outDir": "dist"
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "rspack.config.ts"]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "meeting-notes-ai",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.27.0",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "scripts": {
+    "build": "pnpm run build:shared && pnpm run build:api && pnpm run build:extension",
+    "build:api": "pnpm --filter @meeting-notes/api build",
+    "build:extension": "pnpm --filter @meeting-notes/extension build",
+    "build:shared": "pnpm --filter @meeting-notes/shared build",
+    "dev:api": "pnpm --filter @meeting-notes/api start:dev",
+    "dev:extension": "pnpm --filter @meeting-notes/extension dev",
+    "lint": "pnpm run lint:shared && pnpm run lint:api && pnpm run lint:extension",
+    "lint:api": "pnpm --filter @meeting-notes/api lint",
+    "lint:extension": "pnpm --filter @meeting-notes/extension lint",
+    "lint:shared": "pnpm --filter @meeting-notes/shared lint",
+    "typecheck": "pnpm run typecheck:shared && pnpm run typecheck:api && pnpm run typecheck:extension",
+    "typecheck:api": "pnpm --filter @meeting-notes/api typecheck",
+    "typecheck:extension": "pnpm --filter @meeting-notes/extension typecheck",
+    "typecheck:shared": "pnpm --filter @meeting-notes/shared typecheck",
+    "format": "prettier --check .",
+    "format:write": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.270",
+    "@types/node": "^22.13.11",
+    "@types/react": "^19.1.1",
+    "@types/react-dom": "^19.1.2",
+    "@typescript-eslint/eslint-plugin": "^8.30.1",
+    "@typescript-eslint/parser": "^8.30.1",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.1.2",
+    "eslint-import-resolver-typescript": "^3.8.5",
+    "eslint-plugin-import": "^2.31.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "prettier": "^3.5.3",
+    "rimraf": "^6.0.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@meeting-notes/extension",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "rspack build --config rspack.config.ts --mode production",
+    "dev": "rspack build --config rspack.config.ts --mode development --watch",
+    "lint": "eslint \"src/**/*.{ts,tsx}\" \"rspack.config.ts\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@meeting-notes/shared": "workspace:*",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@rspack/cli": "^1.3.1",
+    "@rspack/core": "^1.3.1",
+    "css-loader": "^7.1.2",
+    "style-loader": "^4.0.0"
+  }
+}
